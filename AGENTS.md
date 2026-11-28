@@ -63,3 +63,7 @@ repository's.
   The search for a domain that doesn't answer moved here with it, from izborna-analiza's weekly watch, so that
   the list is written in one place only and by this repository's own token. The municipality's code is the key
   every project names a municipality by.
+- **A column of the family's look never asks for more than the screen** (28 Nov 2026, the maintainer: "6 može", on
+  Za ili Protiv's phone rules): with the reader's browser text at 2x the footer block's list, `minmax(16rem, 1fr)`,
+  made every page of every site 528 px wide on a 390 px phone, so the phone zoomed out and the text shrank back.
+  A grid's column in rem takes `minmax(min(100%, …), 1fr)`; at the usual size nothing changes.
