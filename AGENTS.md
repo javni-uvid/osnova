@@ -67,3 +67,12 @@ repository's.
   Za ili Protiv's phone rules): with the reader's browser text at 2x the footer block's list, `minmax(16rem, 1fr)`,
   made every page of every site 528 px wide on a 390 px phone, so the phone zoomed out and the text shrank back.
   A grid's column in rem takes `minmax(min(100%, …), 1fr)`; at the usual size nothing changes.
+- **The phone rules and the tool that measures them are the family's** (29 Nov 2026, the maintainer: "2 da", when
+  izborna-analiza took Za ili Protiv's): `shared/design/telefon.md` holds the rules, each with its source;
+  `shared/tools/telefon_emulacija.py` measures a site's published pages on emulated phones, the pages from the site's
+  own `tools/telefon.json`; `template/.github/workflows/telefon.yml` runs it on a runner. What only one site decided
+  under them (Za ili Protiv's bottom bar, its colours for and against, the chamber's seats) stays in that site, with
+  its measurements. Two fixes came with the move: the reduced-motion run counted a site's own `.01ms` durations as
+  motion (now only a millisecond or more), and a page title's ratio is to the body's text, not to 16 px. The footer
+  block's "Javni uvid" link is 24 px tall at least (it was 22, under WCAG 2.5.8), and the bar's hover stands under
+  `(hover: hover)`.
