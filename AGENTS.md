@@ -76,3 +76,10 @@ repository's.
   motion (now only a millisecond or more), and a page title's ratio is to the body's text, not to 16 px. The footer
   block's "Javni uvid" link is 24 px tall at least (it was 22, under WCAG 2.5.8), and the bar's hover stands under
   `(hover: hover)`.
+- **One theme switch for the family** (29 Nov 2026, the maintainer: "Ujednači prekidače"; he named no form, and the
+  form is the conductor's choice, so labelled: Za ili Protiv's, which the maintainer chose for that site two days
+  before). Three buttons after the footer block, "Tema: Svetla · Tamna · Kao na uređaju" in both scripts
+  (`sites.json`), the markup and the head's line in `family.html`, the buttons in `shared/design/tema.js`, the style
+  in `osnova.css`. The choice is kept in the browser under `tema`; the head's line applies it before the first paint,
+  so the page never flashes the other theme; without the script the switch stays hidden and the device decides.
+  izborna-analiza's two-state switch in the header goes; a site that kept the choice under another key moves it once.
